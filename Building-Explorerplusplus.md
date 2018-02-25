@@ -1,5 +1,5 @@
 Requirements:
-* Visual Studio 2013/2015 (earlier versions may work as well)
+* Visual Studio 2015 (earlier versions may work as well)
 * Windows 7.1 SDK
 * Boost C++ libraries
 * Pantheios
