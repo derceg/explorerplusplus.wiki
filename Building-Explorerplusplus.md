@@ -36,3 +36,6 @@ For 64-bit: `cd build\vc14.x64`
 Clone the Explorer++ repository, or download a copy of the code into a directory of your choice, and then open `Explorer++\Explorer++.sln`. From within Visual Studio, select `Debug` > `Start Without Debugging` to compile and run the program.
 
 For an example of the steps that you'll need to go through to build Explorer++, as well as an example of how you might script the build, refer to the `before_build` section in [appveyor.yml](https://github.com/derceg/explorerplusplus/blob/ea1527b577a946f7703af75105bed43a149c4e90/appveyor.yml).
+
+## Translations
+Building the program in release mode will also build all of the translations. The resulting DLLs can then be used with Explorer++.
