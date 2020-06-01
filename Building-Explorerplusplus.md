@@ -1,10 +1,9 @@
 Requirements:
-* Visual Studio 2015, 2017
-* Windows 8 SDK
-* Boost C++ libraries
+* Visual Studio 2017, 2019 (recommended)
+* Windows 10 SDK
 
-## Boost
-The Boost dependencies are managed via NuGet and the relevant packages should be restored automatically when building with Visual Studio. If the packages aren't restored, you can use the following command to restore them manually:
+## NuGet dependencies
+There are a few dependencies that are managed via NuGet and the relevant packages should be restored automatically when building with Visual Studio. If the packages aren't restored, you can use the following command to restore them manually:
 
 `nuget restore Explorer++\Explorer++.sln`
 
