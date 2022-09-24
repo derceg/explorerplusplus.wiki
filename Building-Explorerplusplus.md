@@ -1,5 +1,5 @@
 Requirements:
-* Visual Studio 2017, 2019 (recommended)
+* Visual Studio 2019, 2022 (recommended)
 * Windows 10 SDK
 
 ## NuGet dependencies
